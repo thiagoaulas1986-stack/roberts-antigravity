@@ -1,0 +1,72 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background: Dark Forest Green -->
+    <rect width="500" height="500" fill="#295635"/>
+    
+    <!-- Monogram Group: Centered, Geometric, Interlocking -->
+    <g transform="translate(250, 210)">
+        <!-- Definition of the Monogram Path -->
+        <!-- A thick, blocky design where R and L are integrated -->
+        <!-- Style: Architectural, Stencil-like, Gold -->
+        
+        <!-- The Monogram Container/Frame -->
+        <rect x="-100" y="-100" width="200" height="200" fill="none" stroke="#E0D0B0" stroke-width="12" />
+        
+        <!-- The 'R' and 'L' Shapes -->
+        <path d="
+            M -60 -60 
+            L -60 60 
+            L -20 60 
+            L -20 0 
+            L 20 0 
+            L 20 60 
+            L 60 60 
+            L 60 -20 
+            L 20 -20 
+            L 20 -60 
+            Z 
+            M -20 -20 
+            L -20 -60 
+            L -60 -60 
+            L -60 -20 
+            Z
+            " 
+            fill="#E0D0B0" 
+            stroke="none"
+        />
+        
+        <!-- Refined 'RL' abstract shape: 
+             Vertical bar left (-60)
+             Top bar (-60 to 20)
+             Middle bar (-60 to 20)
+             Leg of R becomes Vertical of L? 
+             Let's try a simpler, clearer stroke based approach for clarity 
+        -->
+    </g>
+    
+    <!-- Re-doing the path for a clear R L interlocking -->
+    <g transform="translate(250, 210)" fill="none" stroke="#E0D0B0" stroke-width="25" stroke-linecap="butt" stroke-linejoin="miter">
+        <!-- Vertical Spine of R -->
+        <line x1="-70" y1="-70" x2="-70" y2="70" />
+        
+        <!-- Top of R -->
+        <path d="M-70,-70 L0,-70 L0,0 L-70,0" fill="none" />
+        
+        <!-- Leg of R -->
+        <line x1="-20" y1="0" x2="20" y2="70" />
+        
+        <!-- L Shape (Interlocking) -->
+        <!-- Vertical of L (offset to right) -->
+        <line x1="50" y1="-40" x2="50" y2="70" />
+        <!-- Base of L -->
+        <line x1="50" y1="70" x2="90" y2="70" />
+    </g>
+
+    <!-- Text Group -->
+    <g text-anchor="middle" fill="#E0D0B0">
+        <!-- Main Name: ROBERTS -->
+        <text x="250" y="380" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="8">ROBERTS</text>
+        
+        <!-- Subtitle: DESIGN & CONSTRUCTION -->
+        <text x="250" y="420" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="3">DESIGN & CONSTRUCTION</text>
+    </g>
+</svg>

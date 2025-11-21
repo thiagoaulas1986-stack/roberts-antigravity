@@ -1,0 +1,28 @@
+# Roberts LDC Design and Construction - robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://robertsldc.com/sitemap.xml
+
+# Crawl-delay
+Crawl-delay: 10
+
+# Disallow admin/private areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+Disallow: *.pdf$
+
+# Allow all images
+Allow: /images/
+
+# Popular bots
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /

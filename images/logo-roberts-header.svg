@@ -1,0 +1,46 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background: Dark Olive/Forest Green (Matching the reference vibe but staying in brand family) -->
+    <rect width="500" height="500" fill="#295635"/>
+    
+    <!-- Monogram Group: Centered -->
+    <g transform="translate(250, 200)">
+        <!-- Style: Thin, Geometric, Architectural Lines -->
+        <!-- Color: Gold/Beige -->
+        
+        <!-- The "Double Top Line" feature from the reference -->
+        <!-- Top floating line -->
+        <line x1="-60" y1="-80" x2="60" y2="-80" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- The Main Structure (RL) -->
+        <!-- Vertical Spine (Shared by R and L) -->
+        <line x1="-20" y1="-60" x2="-20" y2="60" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- R Top Bar -->
+        <line x1="-20" y1="-60" x2="40" y2="-60" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- R Right Vertical (Upper) -->
+        <line x1="40" y1="-60" x2="40" y2="0" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- R Middle Bar -->
+        <line x1="-20" y1="0" x2="40" y2="0" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- R Leg (Diagonal/Straight) -->
+        <line x1="-20" y1="0" x2="40" y2="60" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+        <!-- L Bottom Bar (Extending right) -->
+        <!-- To make it distinct from R leg, maybe extend further or keep simple -->
+        <!-- Actually, let's make the L part of the spine and a bottom bar -->
+        <line x1="-20" y1="60" x2="60" y2="60" stroke="#E0D0B0" stroke-width="4" stroke-linecap="square" />
+        
+    </g>
+
+    <!-- Text Group -->
+    <g text-anchor="middle" fill="#E0D0B0">
+        <!-- Main Name: ROBERTS -->
+        <!-- Font: Sans-serif, Uppercase, Wide Spacing -->
+        <text x="250" y="350" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="400" letter-spacing="12">ROBERTS</text>
+        
+        <!-- Subtitle: DESIGN & CONSTRUCTION -->
+        <text x="250" y="390" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" letter-spacing="4">DESIGN & CONSTRUCTION</text>
+    </g>
+</svg>
